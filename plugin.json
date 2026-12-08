@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "fclosure",
+  "displayName": "Fclosure",
+  "version": "1.0.0",
+  "description": "Search upcoming Texas foreclosure auctions across 145 counties (~98% of postings), inspect property records, loans, equity, and track daily filing changes.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What is the next Texas foreclosure auction day and how many sales are in my county?",
+    "Find the highest-value upcoming foreclosure auctions in Dallas County for next month",
+    "Check what changed in my county over the last 7 days (new listings, postponements, activity)"
+  ],
+  "author": {
+    "name": "Fclosure LLC",
+    "url": "https://fclosure.com"
+  },
+  "homepage": "https://fclosure.com/ai-agents",
+  "repository": "https://github.com/Artem-Trubitsin/fclosure-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "texas",
+    "foreclosure",
+    "auctions",
+    "real-estate",
+    "trustee-sale",
+    "property-data"
+  ]
+}
